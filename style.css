@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: gilroy;
+    color: aliceblue;
 }
 html,
 body {
@@ -22,5 +23,27 @@ body {
     height: 200px;
     width: 200px;
     background-color: rgb(149, 75, 48);
+    /* padding: 30px 60px; */
 
+}
+
+#nav {
+    background-color: rgb(62, 129, 62);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 60px;
+}
+
+#part2 {
+    display: flex;
+    gap: 20px;
+}
+h1 {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 60px;
+    white-space: nowrap;
 }
